@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Single matrix cell item.
+    Uses MaterialCardView for built-in stroke/corner support.
+    The card size is determined by the GridLayoutManager column width,
+    so we use a 1:1 aspect ratio via a custom SquareCardView approach —
+    we set the height to match the measured width in the adapter via
+    a simple onMeasure override trick. Here we just set a minHeight
+    and let the GridLayoutManager do the rest.
+-->
+<com.demo.randommatrix.presentation.ui.custom.SquareCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_3sdp"
+    app:cardCornerRadius="@dimen/_12sdp"
+    app:cardElevation="@dimen/_2sdp"
+    app:strokeWidth="@dimen/_2sdp"
+    app:strokeColor="@color/box_default_border"
+    app:cardBackgroundColor="@color/box_default_bg"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Empty view — colour is entirely on the card background.
+         A transparent overlay View here lets us animate ripple on click. -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</com.demo.randommatrix.presentation.ui.custom.SquareCardView>

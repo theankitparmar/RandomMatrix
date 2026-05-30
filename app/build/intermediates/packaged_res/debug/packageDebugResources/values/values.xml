@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bottom_nav_selected">#2D5BFF</color>
+    <color name="bottom_nav_unselected">#888888</color>
+    <color name="box_blue">#2D5BFF</color>
+    <color name="box_default_bg">#FFFFFF</color>
+    <color name="box_default_border">#CCCCCC</color>
+    <color name="box_green">#3D8B37</color>
+    <color name="box_highlight_bg">#FFF0F0</color>
+    <color name="box_highlight_border">#D32F2F</color>
+    <color name="box_purple">#7B61FF</color>
+    <color name="box_yellow">#F5A623</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="phase_badge_bg">#E8ECFF</color>
+    <color name="primary_blue">#2D5BFF</color>
+    <color name="primary_blue_dark">#1A3FCC</color>
+    <color name="primary_purple">#7B61FF</color>
+    <color name="progress_bg">#DDE3FF</color>
+    <color name="screen_background">#F2F4F8</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#666680</color>
+    <dimen name="border_default">@dimen/_2sdp</dimen>
+    <dimen name="border_highlighted">@dimen/_3sdp</dimen>
+    <string name="app_name">Random Matrix</string>
+    <string name="btn_start">Start Game</string>
+    <string name="completed_default">Completed: 0 / 0</string>
+    <string name="completed_format">Completed: %1$d / %2$d</string>
+    <string name="grid_icon_desc">Grid icon</string>
+    <string name="input_subtitle">Enter a number to generate an N×N grid of boxes</string>
+    <string name="input_title">Matrix Size</string>
+    <string name="instruction_text">Select the highlighted box to process the matrix sequence.</string>
+    <string name="matrix_size_hint">Enter matrix size (e.g. 5)</string>
+    <string name="nav_input">Input</string>
+    <string name="nav_matrix">Matrix</string>
+    <string name="phase_1">Phase 1</string>
+    <string name="phase_2">Phase 2</string>
+    <string name="phase_3">Phase 3</string>
+    <string name="size_hint">Supported range: 2 – 10</string>
+    <string name="title_random_matrix">Random Matrix</string>
+    <style name="Theme.RandomMatrix" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_blue_dark</item>
+        <item name="colorOnPrimary">@color/card_bg</item>
+        <item name="colorSecondary">@color/primary_purple</item>
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="android:statusBarColor">@color/screen_background</item>
+        <item name="android:navigationBarColor">@color/card_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="ToolbarTitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">@dimen/_20ssp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

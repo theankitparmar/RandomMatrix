@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Random Matrix</string>
+    <string name="title_random_matrix">Random Matrix</string>
+
+    <!-- Input Screen -->
+    <string name="input_title">Matrix Size</string>
+    <string name="input_subtitle">Enter a number to generate an N×N grid of boxes</string>
+    <string name="matrix_size_hint">Enter matrix size (e.g. 5)</string>
+    <string name="btn_start">Start Game</string>
+    <string name="size_hint">Supported range: 2 – 10</string>
+    <string name="grid_icon_desc">Grid icon</string>
+
+    <!-- Matrix Screen -->
+    <string name="phase_1">Phase 1</string>
+    <string name="phase_2">Phase 2</string>
+    <string name="phase_3">Phase 3</string>
+    <string name="completed_default">Completed: 0 / 0</string>
+    <string name="completed_format">Completed: %1$d / %2$d</string>
+    <string name="instruction_text">Select the highlighted box to process the matrix sequence.</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_input">Input</string>
+    <string name="nav_matrix">Matrix</string>
+</resources>

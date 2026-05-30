@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.demo.randommatrix.app-debug-39:/layout_activity_home.xml.flat",
+        "source": "com.demo.randommatrix.app-main-41:/layout/activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\drawable_ic_grid.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\drawable\\ic_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\drawable_ic_play_matrix.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\drawable\\ic_play_matrix.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\layout_item_matrix_box.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\layout\\item_matrix_box.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\layout_activity_matrix.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\layout\\activity_matrix.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\drawable_ic_grid_input.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\drawable\\ic_grid_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\layout_activity_input.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\layout\\activity_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-debug-39:\\color_bottom_nav_tint.xml.flat",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\color\\bottom_nav_tint.xml"
+    }
+]

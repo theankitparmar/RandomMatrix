@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_input"
+        android:icon="@drawable/ic_grid_input"
+        android:title="@string/nav_input" />
+
+    <item
+        android:id="@+id/nav_matrix"
+        android:icon="@drawable/ic_play_matrix"
+        android:title="@string/nav_matrix" />
+
+</menu>

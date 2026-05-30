@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-mergeDebugResources-38:\\layout\\item_matrix_box.xml",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\layout\\item_matrix_box.xml"
+    },
+    {
+        "merged": "com.demo.randommatrix.app-mergeDebugResources-38:/layout/activity_home.xml",
+        "source": "com.demo.randommatrix.app-main-41:/layout/activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-mergeDebugResources-38:\\layout\\activity_matrix.xml",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\layout\\activity_matrix.xml"
+    },
+    {
+        "merged": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-mergeDebugResources-38:\\layout\\activity_input.xml",
+        "source": "C:\\Users\\codew\\.gradle\\daemon\\8.10.2\\com.demo.randommatrix.app-main-41:\\layout\\activity_input.xml"
+    }
+]
