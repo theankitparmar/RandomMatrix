@@ -30,5 +30,11 @@ class HomeActivity : AppCompatActivity() {
             val intent = Intent(this, DemoInputActivity::class.java)
             startActivity(intent)
         }
+
+        // Button 3: Launch API Calling Demo (Interview Assessment)
+        binding.btnApiDemo.setOnClickListener {
+            val intent = Intent(this, PhotoListActivity::class.java)
+            startActivity(intent)
+        }
     }
 }
